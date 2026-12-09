@@ -1,0 +1,18 @@
+{
+  "name": "afterfall",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AFTERFALL - mobile-first 2D top-down survival game",
+  "scripts": {
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "android:build": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
