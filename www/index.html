@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#101711">
+  <meta name="description" content="AFTERFALL - a top-down survival game.">
+  <title>AFTERFALL</title>
+  <link rel="stylesheet" href="styles/game.css">
+</head>
+<body>
+  <main id="game" aria-label="AFTERFALL game">
+    <canvas id="world" aria-label="Game world"></canvas>
+
+    <header id="hud">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <div>
+          <strong>AFTERFALL</strong>
+          <small>FIELD TEST · 0.1</small>
+        </div>
+      </div>
+      <div class="day-card"><span>DAY</span><strong id="day-count">01</strong></div>
+    </header>
+
+    <div class="status" aria-live="polite">
+      <span class="status-dot"></span>
+      <span id="status-text">EXPLORING</span>
+    </div>
+
+    <section id="controls" aria-label="Movement controls">
+      <div class="dpad">
+        <button class="direction up" data-dir="up" aria-label="Move up">▲</button>
+        <div class="dpad-row">
+          <button class="direction" data-dir="left" aria-label="Move left">◀</button>
+          <button class="direction" data-dir="down" aria-label="Move down">▼</button>
+          <button class="direction" data-dir="right" aria-label="Move right">▶</button>
+        </div>
+      </div>
+      <div class="control-hint">HOLD TO MOVE</div>
+    </section>
+  </main>
+  <script src="src/main.js"></script>
+</body>
+</html>
